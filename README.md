@@ -2,8 +2,8 @@
 
 - https://about.me/leandropaixao
 - 🍁 Québec - Canadá 🍁
-- 💻 C# - Blazor - C++
-- 🌱 C# | Blazor | C++ | Python
+- 💻 C# - Blazor
+- 🌱 C# | Blazor | Rust | C++ | Python
 
 ##
 
@@ -17,6 +17,7 @@
 <div style="display: inline_block"><br>
   <img align="center" alt="Leandro-csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" />
   <img align="center" alt="Leandro-react" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/blazor/blazor-original.svg" />
+  <img align="center" alt="Leandro-rust" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" />
   <img align="center" alt="Leandro-cplusplus" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" />
   <img align="center" alt="Leandro-python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" />
   <!--
@@ -32,8 +33,7 @@
 <div style="display: inline_block"><br>
   <img align="center" alt="Leandro-python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fedora/fedora-original.svg" />   
   <img align="center" alt="Leandro-python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rider/rider-original.svg" /> 
-  <img align="center" alt="Leandro-python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/clion/clion-original.svg" /> 
-  <img align="center" alt="Leandro-python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/neovim/neovim-original.svg" /> 
+  <img align="center" alt="Leandro-python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" />
   <img align="center" alt="Leandro-python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-original.svg" /> 
 </div>
 
